@@ -4,7 +4,7 @@
 <summary>📜 회의록</summary>
 
 <ul>
-  <li><a href="회의록-2025-10-20">2025-10-20</a></li>
+  <li><a href="https://github.com/home-recipe/home-recipe/wiki/회의록-2025-10-20">2025-10-20</a></li>
   <li><a href="회의록-2025-10-21">2025-10-21</a></li>
   <li><a href="회의록-2025-10-22">2025-10-22</a></li>
   <li><a href="회의록-2025-10-23">2025-10-23</a></li>
