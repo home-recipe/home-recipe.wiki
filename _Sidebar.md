@@ -1,11 +1,22 @@
 ### 🏠 [Home](Home)
 
-### 📜 회의록
+<details>
+<summary>📜 회의록</summary>
 
-### ⚙️ API
-- [API 명세](API/API 명세)
+</details>
 
+<details>
+<summary>⚙️ API</summary>
 
-### ✏️ 규칙
+- [API 명세](API)
+
+</details>
+
+<details>
+<summary>✏️ 규칙</summary>
+
 - [코드 컨벤션](규칙/코드-컨벤션)
 - [Git 브랜치 전략](규칙/브랜치-전략)
+- [커밋 메시지 규칙](규칙/커밋-규칙)
+
+</details>
