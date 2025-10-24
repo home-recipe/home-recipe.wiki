@@ -16,8 +16,8 @@
 <summary>⚙️ API</summary>
 
 <ul>
-  <li><a href="API/명세">API 명세</a></li>
-  <li><a href="API/시나리오">시나리오</a></li>
+  <li><a href="API-명세">API 명세</a></li>
+  <li><a href="API-시나리오">시나리오</a></li>
 </ul>
 
 </details>
