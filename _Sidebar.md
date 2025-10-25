@@ -27,9 +27,9 @@
 <summary>✏️ 규칙</summary>
 
 <ul>
-  <li><a href="규칙/코드-컨벤션">코드 컨벤션</a></li>
-  <li><a href="규칙/브랜치-전략">Git 브랜치 전략</a></li>
-  <li><a href="규칙/커밋-규칙">커밋 메시지 규칙</a></li>
+  <li><a href="규칙-코드-컨벤션">코드 컨벤션</a></li>
+  <li><a href="규칙-브랜치-전략">Git 브랜치 전략</a></li>
+  <li><a href="규칙-커밋-규칙">커밋 메시지 규칙</a></li>
 </ul>
 
 </details>
