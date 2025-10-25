@@ -33,3 +33,13 @@
 </ul>
 
 </details>
+
+<details>
+<summary>💻 프로젝트</summary>
+
+<ul>
+  <li><a href="프로젝트-테이블-설계">테이블 설계</a></li>
+</ul>
+
+</details>
+
