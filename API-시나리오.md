@@ -11,6 +11,7 @@ ex) `{$TYPE}_ERROR_{$NUMBER}`
 | 실패 400 | 이메일 형식이 올바르지 않음 | SIGNUP_ERROR_004
 | 실패 400 | 중복된 이메일로 회원가입 시도 | SIGNUP_ERROR_005
 | 실패 400 | 약관 동의 누락 | SIGNUP_ERROR_006
+| 실패 400 | 중복된 로그인ID로 회원가입 시도 | SIGNUP_ERROR_006
 
 ### 로그인
 | 정상 200 | 로그인 성공, Access/Refresh Token 발급 | |
