@@ -15,6 +15,7 @@ ex) `{$TYPE}_ERROR_{$NUMBER}`
 | 실패 400 | 중복된 휴대폰번호로 회원가입 시도 | SIGNUP_ERROR_008
 | 실패 400 | 로그인ID가 정책을 만족하지 않음 | SIGNUP_ERROR_009
 | 실패 400 | 휴대폰번호 형식이 올바르지 않음 | SIGNUP_ERROR_010
+| 실패 400 | 유효성 검사 오류 | SIGNUP_ERROR_011
 
 ### 로그인
 | 정상 200 | 로그인 성공, Access/Refresh Token 발급 | |
