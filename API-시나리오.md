@@ -3,7 +3,7 @@
 ex) `{$TYPE}_ERROR_{$NUMBER}`
 
 ### 회원가입
-| 정상 201 | 회원가입 성공 | |
+| 정상 201 | 회원가입 성공 | JOIN_SUCCESS |
 |---------|--------------|--|
 | 실패 400 | 필수 필드 누락 | SIGNUP_ERROR_001
 | 실패 400 | 이름이 정책을 만족하지 않음 | SIGNUP_ERROR_002
@@ -18,21 +18,21 @@ ex) `{$TYPE}_ERROR_{$NUMBER}`
 | 실패 400 | 유효성 검사 오류 | SIGNUP_ERROR_011
 
 ### 로그인
-| 정상 200 | 로그인 성공, Access/Refresh Token 발급 | |
+| 정상 200 | 로그인 성공, Access/Refresh Token 발급 | LOGIN_SUCCESS |
 -- | -- | --
 | 실패 400 | 필수 필드 누락 | LOGIN_ERROR_001
 | 실패 401 | 존재하지 않는 아이디 | LOGIN_ERROR_002
 | 실패 401 | 비밀번호 불일치 | LOGIN_ERROR_003
 
 ### 토큰 발급 / 검증
-| 정상 200 | 유효한 토큰으로 요청 성공 | |
+| 정상 200 | 유효한 토큰으로 요청 성공 | AUTH_SUCCESS |
 | -- | -- | -- |
 | 실패 400 | Access Token 누락| AUTH_ERROR_001
 | 실패 401 | 만료된 Access Token | AUTH_ERROR_002
 | 실패 401 | 위조된 Access Token | AUTH_ERROR_003
 
 ### 토큰 갱신
-| 정상 200 | Refresh Token을 검증하고 새 Access Token 발급 | |
+| 정상 200 | Access/Refresh Token 발급 | AUTH_RENEWAL_SUCCESS |
 | -- | -- | -- |
 | 실패 400 | Refresh Token 누락 | AUTH_ERROR_004
 | 실패 401 | Refresh Token 만료 | AUTH_ERROR_005
