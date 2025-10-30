@@ -80,3 +80,8 @@ ex) `{$TYPE}_ERROR_{$NUMBER}`
 | 실패 401 | 로그인하지 않은 사용자의 요청 | RECOMMENDATION_ERROR_002
 | 실패 403 | 다른 사용자의 냉장고로 요청 | RECOMMENDATION_ERROR_003
 | 실패 404 | 냉장고 정보가 존재하지 않음 | RECOMMENDATION_ERROR_004
+
+### 공통
+| 정상 400 | 유효성 검사 실패 | COMMON_001|
+|------|------|-----------|
+| 실패 400 | 알 수 없는 오류 발생 | COMMON_999
