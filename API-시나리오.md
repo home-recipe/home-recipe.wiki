@@ -11,17 +11,13 @@ ex) `{$TYPE}_ERROR_{$NUMBER}`
 | 실패 400 | 이메일 형식이 올바르지 않음 | SIGNUP_ERROR_004
 | 실패 400 | 중복된 이메일로 회원가입 시도 | SIGNUP_ERROR_005
 | 실패 400 | 약관 동의 누락 | SIGNUP_ERROR_006
-| 실패 400 | 중복된 로그인ID로 회원가입 시도 | SIGNUP_ERROR_007
-| 실패 400 | 중복된 휴대폰번호로 회원가입 시도 | SIGNUP_ERROR_008
-| 실패 400 | 로그인ID가 정책을 만족하지 않음 | SIGNUP_ERROR_009
-| 실패 400 | 휴대폰번호 형식이 올바르지 않음 | SIGNUP_ERROR_010
 | 실패 400 | 유효성 검사 오류 | SIGNUP_ERROR_011
 
 ### 로그인
 | 정상 200 | 로그인 성공, Access/Refresh Token 발급 | LOGIN_SUCCESS |
 -- | -- | --
 | 실패 400 | 필수 필드 누락 | LOGIN_ERROR_001
-| 실패 401 | 존재하지 않는 아이디 | LOGIN_ERROR_002
+| 실패 401 | 존재하지 않는 이메일 | LOGIN_ERROR_002
 | 실패 401 | 비밀번호 불일치 | LOGIN_ERROR_003
 
 ### 토큰 발급 / 검증
